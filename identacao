@@ -1,0 +1,6 @@
+name: minha primeira linha de montagem
+on:
+   push:
+        branches: [main]
+jobs:
+      steps:
